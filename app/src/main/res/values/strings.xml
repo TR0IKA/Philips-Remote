@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Philips Remote</string>
+    <string name="tab_remote">Пульт</string>
+    <string name="tab_keyboard">Клавиатура</string>
+    <string name="tab_shortcuts">Шорткаты</string>
+    <string name="tab_apps">Приложения</string>
+    <string name="tab_settings">Настройки</string>
+    <string name="mode_ir">ИК</string>
+    <string name="mode_wifi">Wi-Fi</string>
+    <string name="mode_bt">Bluetooth</string>
+    <string name="tv_none">Телевизор не выбран</string>
+    <string name="status_idle">Готов к работе</string>
+    <string name="connected">Подключено: %1$s</string>
+    <string name="numbers">Цифры</string>
+    <string name="ok">OK</string>
+    <string name="close">Закрыть</string>
+    <string name="save">Сохранить</string>
+    <string name="cancel">Отмена</string>
+    <string name="delete">Удалить</string>
+    <string name="delete_q">Удалить «%1$s»?</string>
+
+    <string name="err_no_tv">Телевизор не выбран. Добавьте его в Настройки → Телевизоры.</string>
+    <string name="err_unreachable">Телевизор недоступен в сети</string>
+    <string name="err_unpaired">Нужно сопряжение: Настройки → Телевизоры → значок ссылки</string>
+    <string name="err_no_ir">В телефоне нет ИК-передатчика или он недоступен</string>
+    <string name="err_no_ir_code">Для этой кнопки нет ИК-кода в профиле</string>
+    <string name="err_bt_unsupported">Bluetooth не поддерживается</string>
+    <string name="err_bt_off">Включите Bluetooth</string>
+    <string name="err_bt_perm">Нет разрешения на Bluetooth</string>
+    <string name="err_bt_nohost">Телевизор не подключён по Bluetooth HID</string>
+    <string name="err_not_supported">Эта кнопка не поддерживается в выбранном режиме</string>
+    <string name="err_text_ir">ИК не умеет вводить текст — переключитесь на Wi-Fi</string>
+    <string name="err_text_bt">По Bluetooth HID доступны только латиница, цифры и пробел</string>
+    <string name="err_launch_wifi">Запуск приложений доступен только в режиме Wi-Fi</string>
+
+    <string name="kb_hint">Текст для телевизора</string>
+    <string name="kb_clear">Очистить поле</string>
+    <string name="kb_symbols">123</string>
+    <string name="kb_letters">ABC</string>
+    <string name="kb_voice_listening">Слушаю…</string>
+    <string name="kb_voice_unavailable">Распознавание речи недоступно на этом телефоне</string>
+    <string name="kb_voice_perm">Нужно разрешение на микрофон</string>
+    <string name="kb_voice_error">Не удалось распознать речь</string>
+
+    <string name="sc_add">Новый шорткат</string>
+    <string name="sc_title">Название</string>
+    <string name="sc_kind_key">Кнопка</string>
+    <string name="sc_kind_link">Ссылка приложения</string>
+    <string name="sc_value_link">Ссылка (например https://www.youtube.com)</string>
+    <string name="default_sc_settings">Настройки</string>
+    <string name="default_sc_input">Источники</string>
+    <string name="default_sc_home">Главный экран</string>
+
+    <string name="apps_note">Android TV не отдаёт список установленных приложений и не позволяет завершать чужие процессы без ADB. Поэтому список ведётся вручную (ссылки приложений), «Перезапуск» = на главный экран + повторный запуск, «Выйти» = Назад ×3 и Домой.</string>
+    <string name="apps_back_out">Выйти из приложения</string>
+    <string name="apps_recents">Недавние</string>
+    <string name="apps_restart">Перезапустить</string>
+    <string name="apps_add">Добавить приложение</string>
+    <string name="apps_name">Название</string>
+
+    <string name="set_design">Оформление</string>
+    <string name="set_design_m3">Material 3</string>
+    <string name="set_design_classic">Classic Remote</string>
+    <string name="theme_dark">Тёмная</string>
+    <string name="theme_light">Светлая</string>
+    <string name="theme_system">Системная</string>
+    <string name="set_language">Язык</string>
+    <string name="lang_system">Системный</string>
+    <string name="lang_ru">Русский</string>
+    <string name="lang_en">English</string>
+    <string name="set_tvs">Телевизоры (Wi-Fi)</string>
+    <string name="tv_scan">Найти в сети</string>
+    <string name="tv_scanning">Поиск…</string>
+    <string name="tv_add">Добавить по IP</string>
+    <string name="tv_add_found">Добавить</string>
+    <string name="tv_name">Название</string>
+    <string name="tv_ip">IP-адрес</string>
+    <string name="tv_pair">Сопряжение</string>
+    <string name="tv_pair_starting">Связываюсь с телевизором…</string>
+    <string name="tv_pair_enter">Введите код, показанный на экране телевизора</string>
+    <string name="tv_pair_code">Код (6 символов)</string>
+    <string name="tv_pair_ok">Сопряжено. Теперь можно управлять по Wi-Fi.</string>
+    <string name="tv_pair_fail">Не получилось. Проверьте IP, что телевизор включён и в той же сети, и код.</string>
+    <string name="wifi_note">Сопряжение делается один раз — после этого телевизор находится по имени и в другой Wi-Fi сети.</string>
+    <string name="set_mode">Режим управления</string>
+    <string name="set_ir">ИК-передатчик</string>
+    <string name="ir_available">ИК-передатчик найден</string>
+    <string name="ir_missing">ИК-передатчик не найден</string>
+    <string name="ir_profile">Профиль Philips RC-6</string>
+    <string name="ir_profile_note">Коды Philips RC-6 по умолчанию не проверены на вашей модели. Нажмите «Тест» у кнопки и поправьте код, если телевизор не реагирует.</string>
+    <string name="ir_addr">Адрес (hex)</string>
+    <string name="ir_freq">Частота, Гц</string>
+    <string name="ir_test">Тест</string>
+    <string name="set_bt">Bluetooth HID</string>
+    <string name="bt_note">Телефон выступает как обычная Bluetooth-клавиатура/мультимедиа-пульт. Это не эмуляция фирменного пульта Philips. Сначала запустите HID, затем выберите телевизор из списка сопряжённых (или найдите телефон в Bluetooth-настройках ТВ).</string>
+    <string name="bt_start">Запустить HID</string>
+    <string name="bt_connect">Подключить</string>
+
+    <string name="widget_mini_desc">Мини-пульт: стрелки, OK, Назад, Домой</string>
+    <string name="widget_volume_desc">Громкость и Mute</string>
+    <string name="widget_quick_desc">Быстрые кнопки: питание, mute, домой, назад, источник</string>
+</resources>

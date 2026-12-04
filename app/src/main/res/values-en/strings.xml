@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Philips Remote</string>
+    <string name="tab_remote">Remote</string>
+    <string name="tab_keyboard">Keyboard</string>
+    <string name="tab_shortcuts">Shortcuts</string>
+    <string name="tab_apps">Apps</string>
+    <string name="tab_settings">Settings</string>
+    <string name="mode_ir">IR</string>
+    <string name="mode_wifi">Wi-Fi</string>
+    <string name="mode_bt">Bluetooth</string>
+    <string name="tv_none">No TV selected</string>
+    <string name="status_idle">Ready</string>
+    <string name="connected">Connected: %1$s</string>
+    <string name="numbers">Numbers</string>
+    <string name="ok">OK</string>
+    <string name="close">Close</string>
+    <string name="save">Save</string>
+    <string name="cancel">Cancel</string>
+    <string name="delete">Delete</string>
+    <string name="delete_q">Delete “%1$s”?</string>
+
+    <string name="err_no_tv">No TV selected. Add one in Settings → TVs.</string>
+    <string name="err_unreachable">TV is unreachable on the network</string>
+    <string name="err_unpaired">Pairing required: Settings → TVs → link icon</string>
+    <string name="err_no_ir">This phone has no IR blaster or it is unavailable</string>
+    <string name="err_no_ir_code">No IR code for this key in the profile</string>
+    <string name="err_bt_unsupported">Bluetooth is not supported</string>
+    <string name="err_bt_off">Turn Bluetooth on</string>
+    <string name="err_bt_perm">Bluetooth permission is missing</string>
+    <string name="err_bt_nohost">TV is not connected over Bluetooth HID</string>
+    <string name="err_not_supported">This key is not supported in the selected mode</string>
+    <string name="err_text_ir">IR cannot type text — switch to Wi-Fi</string>
+    <string name="err_text_bt">Bluetooth HID supports only Latin letters, digits and space</string>
+    <string name="err_launch_wifi">Launching apps works only in Wi-Fi mode</string>
+
+    <string name="kb_hint">Text for the TV</string>
+    <string name="kb_clear">Clear field</string>
+    <string name="kb_symbols">123</string>
+    <string name="kb_letters">ABC</string>
+    <string name="kb_voice_listening">Listening…</string>
+    <string name="kb_voice_unavailable">Speech recognition is unavailable on this phone</string>
+    <string name="kb_voice_perm">Microphone permission is required</string>
+    <string name="kb_voice_error">Could not recognize speech</string>
+
+    <string name="sc_add">New shortcut</string>
+    <string name="sc_title">Title</string>
+    <string name="sc_kind_key">Key</string>
+    <string name="sc_kind_link">App link</string>
+    <string name="sc_value_link">Link (e.g. https://www.youtube.com)</string>
+    <string name="default_sc_settings">Settings</string>
+    <string name="default_sc_input">Sources</string>
+    <string name="default_sc_home">Home screen</string>
+
+    <string name="apps_note">Android TV does not expose the list of installed apps and does not allow killing other processes without ADB. The list is maintained manually (app links); “Restart” = Home + launch again, “Exit” = Back ×3 and Home.</string>
+    <string name="apps_back_out">Exit app</string>
+    <string name="apps_recents">Recents</string>
+    <string name="apps_restart">Restart</string>
+    <string name="apps_add">Add app</string>
+    <string name="apps_name">Name</string>
+
+    <string name="set_design">Appearance</string>
+    <string name="set_design_m3">Material 3</string>
+    <string name="set_design_classic">Classic Remote</string>
+    <string name="theme_dark">Dark</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_system">System</string>
+    <string name="set_language">Language</string>
+    <string name="lang_system">System</string>
+    <string name="lang_ru">Русский</string>
+    <string name="lang_en">English</string>
+    <string name="set_tvs">TVs (Wi-Fi)</string>
+    <string name="tv_scan">Scan network</string>
+    <string name="tv_scanning">Scanning…</string>
+    <string name="tv_add">Add by IP</string>
+    <string name="tv_add_found">Add</string>
+    <string name="tv_name">Name</string>
+    <string name="tv_ip">IP address</string>
+    <string name="tv_pair">Pairing</string>
+    <string name="tv_pair_starting">Contacting the TV…</string>
+    <string name="tv_pair_enter">Enter the code shown on the TV screen</string>
+    <string name="tv_pair_code">Code (6 characters)</string>
+    <string name="tv_pair_ok">Paired. You can now control the TV over Wi-Fi.</string>
+    <string name="tv_pair_fail">Failed. Check the IP, that the TV is on and on the same network, and the code.</string>
+    <string name="wifi_note">Pairing is done once — afterwards the TV is found by name, also on another Wi-Fi network.</string>
+    <string name="set_mode">Control mode</string>
+    <string name="set_ir">IR blaster</string>
+    <string name="ir_available">IR blaster found</string>
+    <string name="ir_missing">IR blaster not found</string>
+    <string name="ir_profile">Philips RC-6 profile</string>
+    <string name="ir_profile_note">Default Philips RC-6 codes are not verified on your model. Press “Test” next to a key and adjust the code if the TV does not react.</string>
+    <string name="ir_addr">Address (hex)</string>
+    <string name="ir_freq">Frequency, Hz</string>
+    <string name="ir_test">Test</string>
+    <string name="set_bt">Bluetooth HID</string>
+    <string name="bt_note">The phone acts as a generic Bluetooth keyboard / media remote. This is not an emulation of the original Philips remote. Start HID first, then pick the TV from the paired list (or find the phone in the TV\'s Bluetooth settings).</string>
+    <string name="bt_start">Start HID</string>
+    <string name="bt_connect">Connect</string>
+
+    <string name="widget_mini_desc">Mini remote: arrows, OK, Back, Home</string>
+    <string name="widget_volume_desc">Volume and Mute</string>
+    <string name="widget_quick_desc">Quick keys: power, mute, home, back, source</string>
+</resources>
